@@ -1,0 +1,8 @@
+{
+  "name": "DrySky",
+  "description": "Smart laundry planner that analyzes weather forecasts to find the perfect window for washing and outdoor drying, optimizing for sunshine, wind, and electricity costs.",
+  "APP_VERSION": "0.1.0",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
